@@ -352,7 +352,7 @@ Para mi fue un reto entender que es realmente una PR.
 
 Al principio pensaba que una Pull Request era simplemente el paso para meter mis cambios en la rama principal, pero en esta práctica entendí que su función real es proponer un cambio y abrir un espacio de revisión y prueba antes de integrarlo. 
 
-Nos costó cogerle el ritmo al orden del flujo de trabajo y al haber tenido que hacer un revert en las PRs de saludo, ahí aprendimos a mirar bien la dirección de la PR, revisar el diff, probar en la MV y entender que aprobar o comentar no es lo mismo que integrar. 
+Nos costó coger el ritmo a la hora de entender el flujo de trabajo. Al haber tenido que hacer un revert en las PRs de saludo, ahí aprendimos a mirar bien la dirección de la PR, revisar el diff, probar en la MV y entender que aprobar o comentar no es lo mismo que integrar. 
 
 Lo que haría para colaborar mejor es revisar siempre las ramas de origen y destino antes de abrir o fusionar una PR, probar los cambios en el navegador antes de dar el visto bueno y escribir comentarios concretos sobre lo comprobado.   
 
